@@ -1,0 +1,187 @@
+<div class="creator-layout">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1 class="brand">FOAD Platform</h1>
+      <p class="role">Concepteur</p>
+    </div>
+
+    <nav class="menu">
+      <a class="menu-item active">
+        <i class="fa-solid fa-house"></i> Tableau de bord
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-list-check"></i> Demandes assignées
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-calendar"></i> Rendez-vous
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-diagram-project"></i> Mes projets
+      </a>
+    </nav>
+
+    <div class="logout">
+      <button (click)="logout()">
+        <i class="fa-solid fa-right-from-bracket"></i> Déconnexion
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <div class="main">
+    <!-- HEADER -->
+    <header class="header">
+      <div>
+        <h2>Tableau de bord</h2>
+        <p>Bienvenue sur votre espace concepteur</p>
+      </div>
+      <div class="header-right">
+        <button class="notif-btn">
+          <i class="fa-solid fa-bell"></i>
+          <span class="notif-dot"></span>
+        </button>
+        <div class="profile">
+          <div class="avatar">C</div>
+          <div>
+            <p class="name">Concepteur</p>
+            <p class="sub">Concepteur Pédagogique</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SCROLLABLE CONTENT -->
+    <main class="content">
+      <!-- CARDS -->
+      <div class="stats-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Demandes assignées</h3>
+            <i class="fa-solid fa-list-check text-green"></i>
+          </div>
+          <p class="value">15</p>
+          <p class="trend warning">5 prioritaires</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Projets en cours</h3>
+            <i class="fa-solid fa-diagram-project text-blue"></i>
+          </div>
+          <p class="value">8</p>
+          <p class="trend positive">3 à livrer cette semaine</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Rendez-vous</h3>
+            <i class="fa-solid fa-calendar text-purple"></i>
+          </div>
+          <p class="value">6</p>
+          <p class="trend blue">Cette semaine</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Taux de complétion</h3>
+            <i class="fa-solid fa-chart-line text-amber"></i>
+          </div>
+          <p class="value">85%</p>
+          <p class="trend positive">+8% ce mois</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- DEMANDES PRIORITAIRES -->
+        <div class="panel">
+          <div class="panel-header">Demandes prioritaires</div>
+          <div class="panel-body">
+            <div class="activity red">
+              <div class="icon red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+              <div>
+                <p><strong>Module interactif - Biologie</strong></p>
+                <span>Prof. Sophie Laurent – Échéance: 16 Jan 2025</span>
+              </div>
+            </div>
+
+            <div class="activity amber">
+              <div class="icon amber"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <p><strong>Quiz adaptatif - Histoire</strong></p>
+                <span>Prof. Jean Moreau – Échéance: 20 Jan 2025</span>
+              </div>
+            </div>
+
+            <div class="activity blue">
+              <div class="icon blue"><i class="fa-solid fa-video"></i></div>
+              <div>
+                <p><strong>Vidéo pédagogique - Physique</strong></p>
+                <span>Prof. Marie Dubois – Échéance: 25 Jan 2025</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AVANCEMENT PROJETS -->
+        <div class="panel">
+          <div class="panel-header">Avancement des projets</div>
+          <div class="panel-body">
+            <div class="stat-row">
+              <div>
+                <span>Module Mathématiques L2</span>
+                <span>90%</span>
+              </div>
+              <div class="progress green" style="--value: 90%;"></div>
+            </div>
+
+            <div class="stat-row">
+              <div>
+                <span>Cours Chimie organique</span>
+                <span>65%</span>
+              </div>
+              <div class="progress blue" style="--value: 65%;"></div>
+            </div>
+
+            <div class="stat-row">
+              <div>
+                <span>Quiz Physique quantique</span>
+                <span>40%</span>
+              </div>
+              <div class="progress amber" style="--value: 40%;"></div>
+            </div>
+
+            <div class="stat-row">
+              <div>
+                <span>Vidéo Histoire moderne</span>
+                <span>25%</span>
+              </div>
+              <div class="progress purple" style="--value: 25%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIONS RAPIDES -->
+      <div class="panel actions">
+        <div class="panel-header">Actions rapides</div>
+        <div class="panel-body">
+          <div class="actions-grid">
+            <div class="action green">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Valider un projet</span>
+            </div>
+            <div class="action blue">
+              <i class="fa-solid fa-calendar-plus"></i>
+              <span>Planifier un rendez-vous</span>
+            </div>
+            <div class="action purple">
+              <i class="fa-solid fa-list-check"></i>
+              <span>Voir toutes les demandes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>

@@ -1,0 +1,193 @@
+<div class="teacher-layout">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1 class="brand">FOAD Platform</h1>
+      <p class="role">Enseignant</p>
+    </div>
+
+    <nav class="menu">
+      <a class="menu-item active">
+        <i class="fa-solid fa-house"></i> Tableau de bord
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-file-lines"></i> Mes demandes
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-calendar"></i> Rendez-vous
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-book"></i> Mes cours
+      </a>
+    </nav>
+
+    <div class="logout">
+      <button (click)="logout()">
+        <i class="fa-solid fa-right-from-bracket"></i> Déconnexion
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN AREA -->
+  <div class="main">
+    <!-- HEADER -->
+    <header class="header">
+      <div>
+        <h2>Tableau de bord</h2>
+        <p>Bienvenue sur votre espace enseignant</p>
+      </div>
+      <div class="header-right">
+        <button class="notif-btn">
+          <i class="fa-solid fa-bell"></i>
+          <span class="notif-dot"></span>
+        </button>
+        <div class="profile">
+          <div class="avatar blue">E</div>
+          <div>
+            <p class="name">Enseignant</p>
+            <p class="sub">Enseignant</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="content">
+      <!-- STATS -->
+      <div class="stats-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Demandes en cours</h3>
+            <i class="fa-solid fa-file-lines text-blue"></i>
+          </div>
+          <p class="value">8</p>
+          <p class="trend positive">+2 cette semaine</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Rendez-vous</h3>
+            <i class="fa-solid fa-calendar text-green"></i>
+          </div>
+          <p class="value">3</p>
+          <p class="trend blue">Prochains 7 jours</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Cours actifs</h3>
+            <i class="fa-solid fa-book text-purple"></i>
+          </div>
+          <p class="value">12</p>
+          <p class="trend gray">5 en production</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Taux de complétion</h3>
+            <i class="fa-solid fa-chart-line text-amber"></i>
+          </div>
+          <p class="value">78%</p>
+          <p class="trend positive">+5% ce mois</p>
+        </div>
+      </div>
+
+      <!-- MAIN GRID -->
+      <div class="grid-2">
+        <!-- DEMANDES RÉCENTES -->
+        <div class="panel">
+          <div class="panel-header">Demandes récentes</div>
+          <div class="panel-body">
+            <div class="activity gray">
+              <div class="icon blue"><i class="fa-solid fa-file-lines"></i></div>
+              <div>
+                <p><strong>Création module e-learning</strong></p>
+                <span>Mathématiques avancées - Niveau L2</span>
+                <div class="status amber">En attente · il y a 2 jours</div>
+              </div>
+            </div>
+
+            <div class="activity gray">
+              <div class="icon green"><i class="fa-solid fa-file-lines"></i></div>
+              <div>
+                <p><strong>Mise à jour contenu</strong></p>
+                <span>Physique quantique - Module 3</span>
+                <div class="status green">En cours · il y a 5 jours</div>
+              </div>
+            </div>
+
+            <div class="activity gray">
+              <div class="icon purple"><i class="fa-solid fa-file-lines"></i></div>
+              <div>
+                <p><strong>Nouveau quiz interactif</strong></p>
+                <span>Chimie organique - Chapitre 5</span>
+                <div class="status blue">Validé · il y a 1 semaine</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RENDEZ-VOUS À VENIR -->
+        <div class="panel">
+          <div class="panel-header">Rendez-vous à venir</div>
+          <div class="panel-body">
+            <div class="meeting">
+              <div class="date blue">
+                <div class="day">15</div>
+                <div class="month">JAN</div>
+              </div>
+              <div class="details">
+                <p><strong>Réunion de suivi</strong></p>
+                <span>Avec Marie Dubois (Conceptrice)</span>
+                <div class="time"><i class="fa-solid fa-clock"></i> 14:00 - 15:00</div>
+              </div>
+            </div>
+
+            <div class="meeting">
+              <div class="date green">
+                <div class="day">18</div>
+                <div class="month">JAN</div>
+              </div>
+              <div class="details">
+                <p><strong>Validation contenu</strong></p>
+                <span>Avec Pierre Martin (Concepteur)</span>
+                <div class="time"><i class="fa-solid fa-clock"></i> 10:00 - 11:30</div>
+              </div>
+            </div>
+
+            <div class="meeting">
+              <div class="date purple">
+                <div class="day">22</div>
+                <div class="month">JAN</div>
+              </div>
+              <div class="details">
+                <p><strong>Présentation module</strong></p>
+                <span>Avec l'équipe pédagogique</span>
+                <div class="time"><i class="fa-solid fa-clock"></i> 15:30 - 17:00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIONS RAPIDES -->
+      <div class="panel actions">
+        <div class="panel-header">Actions rapides</div>
+        <div class="panel-body actions-grid">
+          <div class="action blue">
+            <i class="fa-solid fa-plus-circle"></i>
+            <span>Nouvelle demande</span>
+          </div>
+          <div class="action green">
+            <i class="fa-solid fa-calendar-plus"></i>
+            <span>Planifier un rendez-vous</span>
+          </div>
+          <div class="action purple">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Consulter mes cours</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>

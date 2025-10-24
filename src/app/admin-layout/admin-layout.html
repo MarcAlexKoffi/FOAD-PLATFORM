@@ -1,0 +1,208 @@
+<div class="admin-layout">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1 class="brand">FOAD Platform</h1>
+      <p class="role">Administrateur</p>
+    </div>
+
+    <nav class="menu">
+      <a class="menu-item active">
+        <i class="fa-solid fa-house"></i> Tableau de bord
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-users"></i> Utilisateurs
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-file-lines"></i> Toutes les demandes
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-book"></i> Tous les cours
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-chart-bar"></i> Analytiques
+      </a>
+      <a class="menu-item">
+        <i class="fa-solid fa-gear"></i> Paramètres
+      </a>
+    </nav>
+
+    <div class="logout">
+      <button (click)="logout()">
+        <i class="fa-solid fa-right-from-bracket"></i> Déconnexion
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <div class="main">
+    <!-- HEADER -->
+    <header class="header">
+      <div>
+        <h2>Tableau de bord</h2>
+        <p>Vue d’ensemble de la plateforme</p>
+      </div>
+      <div class="header-right">
+        <button class="notif-btn">
+          <i class="fa-solid fa-bell"></i>
+          <span class="notif-dot"></span>
+        </button>
+        <div class="profile">
+          <div class="avatar">A</div>
+          <div>
+            <p class="name">Admin</p>
+            <p class="sub">Administrateur</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="content">
+      <!-- Statistiques principales -->
+      <div class="stats-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Utilisateurs actifs</h3>
+            <i class="fa-solid fa-users text-purple"></i>
+          </div>
+          <p class="value">247</p>
+          <p class="trend positive">+12 ce mois</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Demandes totales</h3>
+            <i class="fa-solid fa-file-lines text-blue"></i>
+          </div>
+          <p class="value">1,234</p>
+          <p class="trend blue">156 en cours</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Cours publiés</h3>
+            <i class="fa-solid fa-book text-green"></i>
+          </div>
+          <p class="value">89</p>
+          <p class="trend warning">23 en production</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Taux de satisfaction</h3>
+            <i class="fa-solid fa-star text-amber"></i>
+          </div>
+          <p class="value">4.8</p>
+          <p class="trend positive">+0.3 ce mois</p>
+        </div>
+      </div>
+
+      <!-- Activité récente + statistiques -->
+      <div class="grid-2">
+        <!-- Activité récente -->
+        <div class="panel">
+          <div class="panel-header">
+            <h3>Activité récente</h3>
+          </div>
+          <div class="panel-body">
+            <div class="activity">
+              <div class="icon green"><i class="fa-solid fa-user-plus"></i></div>
+              <div>
+                <p><strong>Marie Dubois</strong> s’est inscrite</p>
+                <span>Il y a 5 minutes</span>
+              </div>
+            </div>
+
+            <div class="activity">
+              <div class="icon blue"><i class="fa-solid fa-check-circle"></i></div>
+              <div>
+                <p><strong>Pierre Martin</strong> a validé un cours</p>
+                <span>Il y a 15 minutes</span>
+              </div>
+            </div>
+
+            <div class="activity">
+              <div class="icon purple"><i class="fa-solid fa-file-alt"></i></div>
+              <div>
+                <p><strong>Sophie Laurent</strong> a créé une demande</p>
+                <span>Il y a 1 heure</span>
+              </div>
+            </div>
+
+            <div class="activity">
+              <div class="icon amber"><i class="fa-solid fa-calendar"></i></div>
+              <div>
+                <p><strong>Jean Moreau</strong> a planifié un rendez-vous</p>
+                <span>Il y a 2 heures</span>
+              </div>
+            </div>
+
+            <div class="activity">
+              <div class="icon red"><i class="fa-solid fa-exclamation-triangle"></i></div>
+              <div>
+                <p>Demande urgente assignée à <strong>Claire Petit</strong></p>
+                <span>Il y a 3 heures</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Statistiques système -->
+        <div class="panel">
+          <div class="panel-header">
+            <h3>Statistiques système</h3>
+          </div>
+          <div class="panel-body">
+            <div class="stat-row">
+              <div><span>Enseignants</span><strong>142</strong></div>
+              <div class="progress blue" style="--value:57%;"></div>
+            </div>
+
+            <div class="stat-row">
+              <div><span>Concepteurs</span><strong>68</strong></div>
+              <div class="progress green" style="--value:27%;"></div>
+            </div>
+
+            <div class="stat-row">
+              <div><span>Administrateurs</span><strong>37</strong></div>
+              <div class="progress purple" style="--value:15%;"></div>
+            </div>
+
+            <div class="status-section">
+              <h4>Demandes par statut</h4>
+              <ul>
+                <li><span>En attente</span><span class="badge amber">45</span></li>
+                <li><span>En cours</span><span class="badge blue">78</span></li>
+                <li><span>Validées</span><span class="badge green">234</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actions rapides -->
+      <div class="panel actions">
+        <h3>Actions administrateur</h3>
+        <div class="actions-grid">
+          <button class="action purple">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Ajouter utilisateur</span>
+          </button>
+          <button class="action blue">
+            <i class="fa-solid fa-file-alt"></i>
+            <span>Voir demandes</span>
+          </button>
+          <button class="action green">
+            <i class="fa-solid fa-chart-bar"></i>
+            <span>Rapports</span>
+          </button>
+          <button class="action amber">
+            <i class="fa-solid fa-gear"></i>
+            <span>Paramètres</span>
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
